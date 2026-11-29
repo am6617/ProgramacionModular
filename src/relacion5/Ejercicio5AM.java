@@ -1,10 +1,44 @@
 package relacion5;
 
-public class Ejercicio5AM {
 
-	public static void main(String[] args) {
-		
+import java.util.Scanner;
+
+public class Ejercicio5 {
+	private static Scanner teclado = new Scanner(System.in);
+    public static void main(String[] args) {
+
+        
+
+        System.out.print("Introduce frase: ");
+        String frase = sc.nextLine();
+
+        System.out.print("Palabra escondida: ");
+        String palabra = sc.nextLine();
+
+        if (buscarPalabra(frase, palabra)) {
+            System.out.println("Encontrada");
+        } else {
+            System.out.println("No se encuentra");
+        }
+
 
 	}
 
+    private static boolean buscarPalabra(String frase, String palabra) {
+
+        int posicion = 0;
+
+        for (int i = 0; i < frase.length(); i++) {
+
+            if (frase.charAt(i) == palabra.charAt(posicion)) {
+                posicion++;
+            }
+
+            if (posicion == palabra.length()) {
+                return true;
+            }
+        }
+
+        return false;
+    }
 }
