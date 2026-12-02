@@ -3,17 +3,17 @@ package relacion5;
 
 import java.util.Scanner;
 
-public class Ejercicio5 {
+public class Ejercicio5AM {
 	private static Scanner teclado = new Scanner(System.in);
     public static void main(String[] args) {
 
         
 
         System.out.print("Introduce frase: ");
-        String frase = sc.nextLine();
+        String frase = teclado.nextLine();
 
         System.out.print("Palabra escondida: ");
-        String palabra = sc.nextLine();
+        String palabra = teclado.nextLine();
 
         if (buscarPalabra(frase, palabra)) {
             System.out.println("Encontrada");
